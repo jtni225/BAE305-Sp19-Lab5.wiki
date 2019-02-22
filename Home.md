@@ -1,9 +1,8 @@
-# Lab 1 - Microcontrollers
+# Lab 5 - Microcontrollers
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The purpose of this lab is to become familiar with using Arduino to complete basic analytical tasks using basic coding. Different display commands will be used to show information on the Arduino display and internal programs will be run to showcase features available within Arduino. Multiple circuits utilizing different programs will be constructed and analyzed. In order for the information to be analyzed, the Arduino must be coded to display read values using AnalogReadSerial, DigitalReadSerial, and AnalogInOutSerial commands.   
 # Materials
 1. RedBoard
 2. Two Potentiometers
