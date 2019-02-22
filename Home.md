@@ -118,10 +118,11 @@ void loop() {
 }
 ```
 The final circuit was then constructed according to the schematic in the Assembly section. The AnalogInOutSerial program included in the Arduino software was then then uploaded to the RedBoard and ran. The potentiometer was then adjusted and the corresponding change in the brightness of the LED was observed.
+```
 // These constants won't change. They're used to give names to the pins used:
 const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to
 const int analogOutPin = 9; // Analog output pin that the LED is attached to
-```
+
 int sensorValue = 0;        // value read from the pot
 int outputValue = 0;        // value output to the PWM (analog out)
 
