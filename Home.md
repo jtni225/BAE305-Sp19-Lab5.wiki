@@ -11,10 +11,8 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 4. LED
 5. 220 Ohm Resistor
 6. 10 kOhm Resistor
-7. Arduino Software
-8. Micro USB cable
-9. Various wires
-10. Breadboard
+7. Various wires
+8. Breadboard
 # Assembly Procedures
 The first circuit, used to blink an LED, was built on the breadboard utilizing the RedBoard, LED, 220 Ohm resistor, and wires according the the schematic shown below.
 
@@ -32,7 +30,8 @@ The final circuit, used to read analog input from a push button and turning on a
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%204_schem.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+1. Arduino Software
+2. Micro USB cable
 # Test Procedures
 How did you test the system to get your results
 # Test Results
