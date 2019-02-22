@@ -26,7 +26,7 @@ The third circuit, used to read analog input from two potentiometers, was built 
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%203_schem.png)
 
-The final circuit, used to read analog input from a push button and turning on an LED based on that input, was built on the breadboard utilizing the RedBoard, push button, 10 kOhm resistor, 220 Ohm resistor and wires according the the schematic shown below.
+The fourth circuit, used to read analog input from a push button and turning on an LED based on that input, was built on the breadboard utilizing the RedBoard, push button, 10 kOhm resistor, 220 Ohm resistor and wires according the the schematic shown below.
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%204_schem.png)
 # Test Equipment
@@ -86,6 +86,7 @@ void loop() {
   delay(1000);        // delay in between reads for stability
 }
 ```
+The final circuit was then constructed according to the schematic in the Assembly section. The 
 ```
 int pushButton = 2;
 
@@ -109,8 +110,6 @@ void loop() {
   {
   digitalWrite(LED_BUILTIN, LOW);
   }
-  // print out the state of the button:
-  Serial.println(buttonState);
   delay(100);        // delay in between reads for stability
 }
 ```
