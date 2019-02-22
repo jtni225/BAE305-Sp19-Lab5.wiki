@@ -35,6 +35,7 @@ The final circuit, used to read analog input from a push button and turning on a
 # Test Procedures
 After constructing the first circuit, as shown in the Assembly section, the Blink program included in the Arduino software, shown below, was uploaded onto the RedBoard via the MicroUSB cable and the program was run. 
 
+'''arduino
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
   pinMode(LED_BUILTIN, OUTPUT);
@@ -47,7 +48,7 @@ void loop() {
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
   delay(1000);                       // wait for a second
 }
-
+'''
 The second circuit was then constructed
 # Test Results
 What are your results?
