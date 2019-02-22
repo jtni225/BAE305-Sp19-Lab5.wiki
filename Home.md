@@ -49,7 +49,7 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
-The second circuit was then constructed
+The second circuit was then constructed, according to the schematic in the Assembly section, and the
 # Test Results
 What are your results?
 # Discussion
