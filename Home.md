@@ -151,7 +151,7 @@ void loop() {
 }
 ```
 # Test Results
-No results taken. 
+All results were observed through the functionality of the program and circuit. 
 # Discussion
 The Blink program made an LED light flash on and off. It did this by setting the voltage of the pin connected to the LED to HIGH (on) or LOW (off), with a delay time in between. The program looped through these commands to make the light flash.  
 The Serial Analog Read program allowed for the reading of the voltages across the potentiometer. The program was adjusted to display the voltage in the serial output rather than A/D counts using a simple conversion factor.
