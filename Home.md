@@ -49,7 +49,43 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
-The second circuit was then constructed, according to the schematic in the Assembly section, and the
+The second circuit was then constructed, according to the schematic in the Assembly section, and the AnalogReadSerial program included in the Arduino software was modified to display volts in the serial output rather than A/D counts, as shown below. The program was then uploaded and ran. The potentiometer was adjusted and changes in voltage across the potentiometer were observed in the serial output.
+
+```
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+void loop() {
+  // read the input on analog pin 0:
+  float sensorValue = analogRead(A0)*5/1023.0;
+  // print out the value you read:
+  Serial.print("V1 = ");
+  Serial.println(sensorValue);
+  delay(1000);        // delay in between reads for stability
+}
+```
+
+
+```
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+void loop() {
+  // read the input on analog pin 0:
+  float sensorValue = analogRead(A0)*5/1023.0;
+  float sensorValue1 = analogRead(A1)*5/1023.0;
+  // print out the value you read:
+  Serial.print("V1 = ");
+  Serial.println(sensorValue);
+  Serial.print("V2 = ");
+  Serial.println(sensorValue1);
+  delay(1000);        // delay in between reads for stability
+}
+```
 # Test Results
 No results taken. 
 # Discussion
