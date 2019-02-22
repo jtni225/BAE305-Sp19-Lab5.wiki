@@ -26,9 +26,13 @@ The third circuit, used to read analog input from two potentiometers, was built 
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%203_schem.png)
 
-The fourth circuit, used to read analog input from a push button and turning on an LED based on that input, was built on the breadboard utilizing the RedBoard, push button, 10 kOhm resistor, 220 Ohm resistor and wires according the the schematic shown below.
+The fourth circuit, used to read analog input from a push button and turning on an LED based on that input, was built on the breadboard utilizing the RedBoard, push button, 10 kOhm resistor, 220 Ohm resistor, LED, and wires according the the schematic shown below.
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%204_schem.png)
+
+The final circuit, used to read analog input from a potentiometer and adjusting the brightness of an LED based on that input, was built on the breadboard utilizing the RedBoard, potentiometer, 220 Ohm resistor, LED, and wires according the the schematic shown below.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%205_schem.png)
 # Test Equipment
 1. Arduino Software
 2. Micro USB cable
