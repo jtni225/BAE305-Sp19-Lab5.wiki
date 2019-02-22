@@ -33,9 +33,9 @@ The final circuit, used to read analog input from a push button and turning on a
 1. Arduino Software
 2. Micro USB cable
 # Test Procedures
-After constructing the first circuit, as shown in the Assembly section, the Blink program included in the Arduino software, shown below, was uploaded onto the RedBoard via the MicroUSB cable and the program was run. 
+After constructing the first circuit, as shown in the Assembly section, the Blink program included in the Arduino software, shown below, was uploaded onto the RedBoard via the MicroUSB cable. The program was then run and the blinking LED was observed. 
 
-```arduino
+```
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
   pinMode(LED_BUILTIN, OUTPUT);
@@ -49,7 +49,7 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
-The second circuit was then constructed, according to the schematic in the Assembly section, and the AnalogReadSerial program included in the Arduino software was modified to display volts in the serial output rather than A/D counts, as shown below. The program was then uploaded and ran. The potentiometer was adjusted and changes in voltage across the potentiometer were observed in the serial output.
+The second circuit was then constructed according to the schematic in the Assembly section. The AnalogReadSerial program included in the Arduino software was then modified to display volts in the serial output rather than A/D counts, as shown below. The program was then uploaded and ran. The potentiometer was adjusted and changes in voltage across the potentiometer were observed in the serial output.
 
 ```
 void setup() {
@@ -66,7 +66,7 @@ void loop() {
   delay(1000);        // delay in between reads for stability
 }
 ```
-
+The third circuit was then constructed according to the schematic in the Assembly section. The program used for the single potentiometer above was modified again to read the voltage across a second potentiometer and display both voltages in the serial output, as shown below. The program was then uploaded and ran. Both potentiometers were adjusted and the changes in the voltage across each potentiometer were observed in the serial output.
 
 ```
 void setup() {
