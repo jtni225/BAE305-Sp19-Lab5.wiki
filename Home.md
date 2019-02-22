@@ -49,7 +49,7 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
-The second circuit was then constructed according to the schematic in the Assembly section. The AnalogReadSerial program included in the Arduino software was then modified to display volts in the serial output rather than A/D counts, as shown below. The program was then uploaded and ran. The potentiometer was adjusted and changes in voltage across the potentiometer were observed in the serial output.
+The second circuit was then constructed according to the schematic in the Assembly section. The AnalogReadSerial program included in the Arduino software was then modified to display volts in the serial output rather than A/D counts, as shown below. The program was then uploaded to the RedBoard and ran. The potentiometer was adjusted and changes in voltage across the potentiometer were observed in the serial output.
 
 ```
 void setup() {
@@ -66,7 +66,7 @@ void loop() {
   delay(1000);        // delay in between reads for stability
 }
 ```
-The third circuit was then constructed according to the schematic in the Assembly section. The program used for the single potentiometer above was modified again to read the voltage across a second potentiometer and display both voltages in the serial output, as shown below. The program was then uploaded and ran. Both potentiometers were adjusted and the changes in the voltage across each potentiometer were observed in the serial output.
+The third circuit was then constructed according to the schematic in the Assembly section. The program used for the single potentiometer above was modified again to read the voltage across a second potentiometer and display both voltages in the serial output, as shown below. The program was then uploaded to the RedBoard and ran. Both potentiometers were adjusted and the changes in the voltage across each potentiometer were observed in the serial output.
 
 ```
 void setup() {
@@ -86,7 +86,7 @@ void loop() {
   delay(1000);        // delay in between reads for stability
 }
 ```
-The final circuit was then constructed according to the schematic in the Assembly section. The 
+The fourth circuit was then constructed according to the schematic in the Assembly section. The DigitalReadSerial program included in the Arduino software was then modified to power on the LED whenever the button was pushed, as shown below. The program was then uploaded to the RedBoard and ran. The button was then activated and deactivated and the LED turning on and off based on the buttons state was observed.
 ```
 int pushButton = 2;
 
