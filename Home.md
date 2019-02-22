@@ -13,8 +13,11 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 6. Arduino Software
 7. Micro USB cable
 8. Various wires
+9. Breadboard
 # Assembly Procedures
-![]()
+The first circuit was built on the breadboard utilizing the RedBoard, LED, 220 Ohm resistors, and wires according the the schematic shown below.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab5/blob/master/Lab%205%20Part%201_schem.png)
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
